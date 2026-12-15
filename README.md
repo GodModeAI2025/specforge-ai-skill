@@ -509,7 +509,7 @@ Die Versionsgeschichte von 1.0 bis 3.2 steht in [CHANGELOG.md](CHANGELOG.md).
 
 ## Lizenz
 
-MIT — siehe [LICENSE](LICENSE).
+Privates Forschungs- und Schulungsprojekt. Für den eigenen Skill gilt die [MIT-Lizenz](LICENSE).
 
 ---
 
